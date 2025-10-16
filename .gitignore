@@ -1,0 +1,13 @@
+# Build folders
+build/
+app/build/
+
+# IDE files
+.idea/
+
+# Gradle files
+.gradle/
+
+# Mark Down
+IMPLEMENTACION.md
+
